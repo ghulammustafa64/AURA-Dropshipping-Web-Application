@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AURA | Bespoke Luxury Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="promo-banner">
+        <p>Global Priority Shipping on all Handcrafted Orders</p>
+    </div>
+
+    <header class="header-main" id="sticky-nav">
+        <div class="nav-wrap">
+            <div class="brand-logo">
+                <a href="#">AURA<span>.</span></a>
+            </div>
+            
+            <nav class="nav-desktop">
+                <a href="#collections" class="nav-item">Collections</a>
+                <a href="#studio" class="nav-item">The Studio</a>
+                <a href="#reviews" class="nav-item">Journal</a>
+            </nav>
+
+            <div class="nav-controls">
+                <button class="action-trigger search-btn" aria-label="Search">Search</button>
+                <button class="action-trigger cart-btn">Cart <span class="cart-num">0</span></button>
+                <button class="menu-toggle" id="menu-icon">
+                    <span class="line-top"></span>
+                    <span class="line-bottom"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-nav-panel" id="mobile-overlay">
+        <div class="panel-inner">
+            <a href="#collections" class="panel-link">Collections</a>
+            <a href="#studio" class="panel-link">The Studio</a>
+            <a href="#reviews" class="panel-link">Journal</a>
+            <div class="panel-footer">
+                <a href="#" class="btn-solid-full">Get Started</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero-viewport">
+            <div class="hero-bg">
+                <img src="./assets/hero1.jpg" alt="Bespoke Background">
+            </div>
+            <div class="hero-text">
+                <span class="label-reveal">Est. 2024</span>
+                <h1 class="heading-reveal">Precision In <br>Every Detail.</h1>
+                <p class="para-reveal">Luxury is personal. Discover our collection of hand-finished essentials designed to be uniquely yours.</p>
+                <div class="hero-buttons">
+                    <a href="#collections" class="btn-prime">Shop Collection</a>
+                    <a href="#studio" class="btn-ghost">Our Craft</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="collections" class="gallery-section">
+            <div class="container">
+                <div class="gallery-header scroll-item">
+                    <h2 class="title-main">Curated For You</h2>
+                    <p class="title-sub">Select a category to begin your customization journey.</p>
+                </div>
+
+                <div class="category-masonry">
+                    <div class="masonry-box tall scroll-item">
+                        <img src="./assets/watch.avif" alt="Watches">
+                        <div class="box-content">
+                            <h3>Timepieces</h3>
+                            <a href="#" class="btn-link">Explore</a>
+                        </div>
+                    </div>
+                    <div class="masonry-box scroll-item">
+                        <img src="./assets/leather.avif" alt="Leather">
+                        <div class="box-content">
+                            <h3>Bespoke Leather</h3>
+                            <a href="#" class="btn-link">Explore</a>
+                        </div>
+                    </div>
+                    <div class="masonry-box scroll-item">
+                        <img src="./assets/jewellry.avif" alt="Jewelry">
+                        <div class="box-content">
+                            <h3>Fine Jewelry</h3>
+                            <a href="#" class="btn-link">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="container">
+                <div class="grid-display">
+                    <div class="product-card scroll-item">
+                        <div class="card-visual">
+                            <img src="./assets/waatch.jpg" alt="Product">
+                            <button class="quick-add" aria-label="Quick Add">Quick Add</button>
+                        </div>
+                        <div class="card-meta">
+                            <h4>The Classic Chrono</h4>
+                            <span class="meta-price">$320</span>
+                            <a href="#" class="btn-card-action">Personalize Now</a>
+                        </div>
+                    </div>
+                    <div class="product-card scroll-item">
+                        <div class="card-visual">
+                            <img src="./assets/makeup.jpg" alt="Product">
+                            <button class="quick-add">Quick Add</button>
+                        </div>
+                        <div class="card-meta">
+                            <h4>Gold Minimalist Cuff</h4>
+                            <span class="meta-price">$180</span>
+                            <a href="#" class="btn-card-action">Personalize Now</a>
+                        </div>
+                    </div>
+                    <div class="product-card scroll-item">
+                        <div class="card-visual">
+                            <img src="./assets/wallet.jpg" alt="Product">
+                            <button class="quick-add">Quick Add</button>
+                        </div>
+                        <div class="card-meta">
+                            <h4>Full-Grain Portfolio</h4>
+                            <span class="meta-price">$145</span>
+                            <a href="#" class="btn-card-action">Personalize Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="studio" class="studio-intro">
+            <div class="container split-layout">
+                <div class="studio-text scroll-item">
+                    <span class="upper-label">Craftsmanship</span>
+                    <h2>Engineered for <br>Longevity</h2>
+                    <p>We believe objects should tell a story. Every piece in our studio is meticulously laser-engraved or hand-stamped by specialists with over 20 years of experience.</p>
+                    <div class="studio-stats">
+                        <div class="stat-unit">
+                            <span class="unit-val" data-max="20">0</span>
+                            <span class="unit-tag">Master Artisans</span>
+                        </div>
+                        <div class="stat-unit">
+                            <span class="unit-val" data-max="50">0</span>
+                            <span class="unit-tag">Global Studios</span>
+                        </div>
+                    </div>
+                    <button class="btn-prime">Tour The Studio</button>
+                </div>
+                <div class="studio-visual scroll-item">
+                    <img src="./assets/manufactured.jpg" alt="Studio Image">
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-zone">
+            <div class="container">
+                <div class="newsletter-card scroll-item">
+                    <h3>Inside AURA</h3>
+                    <p>Subscribers receive exclusive access to limited drops and atelier updates.</p>
+                    <form class="join-form">
+                        <div class="input-row">
+                            <input type="email" placeholder="Email address" required aria-label="Email">
+                            <button type="submit" class="btn-form">Join Now</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-end">
+        <div class="container footer-grid">
+            <div class="foot-brand">
+                <h3 class="logo-small">AURA</h3>
+                <p>Personalized luxury, delivered worldwide.</p>
+            </div>
+            <div class="foot-nav">
+                <div class="foot-col">
+                    <h6>Collections</h6>
+                    <a href="#">New Season</a>
+                    <a href="#">Gifts for Him</a>
+                    <a href="#">Gifts for Her</a>
+                </div>
+                <div class="foot-col">
+                    <h6>Studio</h6>
+                    <a href="#">Our Story</a>
+                    <a href="#">Sourcing</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+            <div class="foot-social">
+                <h6>Follow</h6>
+                <div class="icon-links">
+                    <a href="#" class="social-ball">In</a>
+                    <a href="#" class="social-ball">Fb</a>
+                </div>
+            </div>
+        </div>
+        <div class="foot-legal container">
+            <p>&copy; 2025 AURA. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+<script src="./app.js"></script>
+</html>
